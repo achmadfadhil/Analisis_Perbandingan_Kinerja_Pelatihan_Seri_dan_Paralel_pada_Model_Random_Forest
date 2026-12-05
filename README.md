@@ -47,4 +47,4 @@ py -m Code.<nama_skrip_paralel>
 
 
 ## Hasil evaluasi performa 
-![Grafik Waktu,Speedup,dan Efisiensi Untuk 1 juta pertama](Output/1jt_data/comparison_chart.png)
+![Grafik Waktu,Speedup,dan Efisiensi Untuk 1 juta pertama](Output/1jt_data/analysis/comparison_chart.png)
