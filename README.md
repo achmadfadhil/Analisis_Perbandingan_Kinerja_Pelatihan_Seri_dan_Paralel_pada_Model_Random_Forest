@@ -1,16 +1,17 @@
-# Komparasi Komputasi Serial vs. Paralel pada Random Forest (Dataset UCI HIGGS)
+# Analisis Perbandingan Kinerja Pelatihan Seri dan Paralel pada Model Random Forest Menggunakan Dataset UCI HIGGS
+
 Eksperimen komputasi untuk mengevaluasi percepatan waktu pelatihan (training speedup), efisiensi paralel, batas Hukum Amdahl (Amdahl's Law), penggunaan memori puncak (peak memory usage), serta konsistensi prediksi antara metode pelatihan Serial dan Paralel menggunakan algoritma Random Forest Classifier pada dataset berskala besar.
 
 
 
 
-## 📊 Sumber Dataset
+## Sumber Dataset
 
 Karena ukuran file dataset UCI HIGGS melebihi batas ukuran file maksimum GitHub (100 MB), dataset mentah tidak disertakan langsung di dalam repositori ini.
 
 Silakan unduh dataset melalui tautan resmi berikut:
 
-👉 **[Unduh Dataset UCI HIGGS (UCI Machine Learning Repository)](https://archive.ics.uci.edu/dataset/280/higgs)**
+**[Unduh Dataset UCI HIGGS (UCI Machine Learning Repository)](https://archive.ics.uci.edu/dataset/280/higgs)**
 
 Spesifikasi Data:
 
@@ -27,14 +28,14 @@ Setelah mengunduh dan mengekstrak file HIGGS.csv, letakkan file tersebut di dala
 Data/HIGGS.csv
 
 
-## ⚙️ Prasyarat & Instalasi
+## Prasyarat & Instalasi
 
 Pastikan Python (versi 3.8 atau lebih baru) sudah terpasang, lalu instal dependensi yang dibutuhkan:
 
 pip install numpy pandas scikit-learn matplotlib seaborn psutil
 
 
-## 🚀 Cara Menjalankan
+## Cara Menjalankan
 
 Pastikan file HIGGS.csv sudah berada di dalam folder Data/HIGGS.csv.
 
