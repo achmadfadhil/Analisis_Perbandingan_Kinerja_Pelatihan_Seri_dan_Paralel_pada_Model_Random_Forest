@@ -34,6 +34,10 @@ Pastikan Python (versi 3.8 atau lebih baru) sudah terpasang, lalu instal depende
 
 pip install numpy pandas scikit-learn matplotlib seaborn psutil
 
+## Kode Pemograman
+* [Kode Serial (`Code/rf_serial.py`)](Code/rf_serial.py)
+* [Kode Paralel (`Code/rf_parallel.py`)](Code/rf_parallel.py)
+
 
 ## Cara Menjalankan
 
