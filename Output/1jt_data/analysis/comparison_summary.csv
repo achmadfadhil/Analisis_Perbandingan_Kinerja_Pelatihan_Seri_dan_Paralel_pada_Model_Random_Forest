@@ -1,0 +1,10 @@
+Metrik,Seri,Paralel,Analisis
+Worker CPU Aktif,1,4,4x core
+Waktu Muat Data (detik),13.07,11.11,I/O seri
+Waktu Pelatihan (detik),750.11,276.83,Speedup 2.71x
+Waktu Evaluasi (detik),11.10,4.52,Speedup 2.46x
+Total Waktu (detik),774.28,292.45,Speedup 2.65x
+Efisiensi Paralel (%),-,67.74%,Speedup / Core
+Akurasi (%),72.63%,72.63%,Selisih 0.00%
+ROC-AUC,0.8055,0.8055,Selisih 0.0000
+Puncak RAM (MB),400.81,409.76,+8.95 MB

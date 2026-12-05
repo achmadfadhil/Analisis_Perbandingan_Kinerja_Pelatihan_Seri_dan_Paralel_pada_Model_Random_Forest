@@ -1,0 +1,16 @@
+{
+  "mode": "parallel",
+  "n_jobs": -1,
+  "cpu_cores_available": 4,
+  "input_path": "C:\\Studi Mandiri\\Training Paralel AI\\Data\\HIGGS.csv",
+  "train_samples": 800000,
+  "test_samples": 200000,
+  "n_estimators": 100,
+  "max_depth": 15,
+  "load_time_sec": 11.1062,
+  "train_time_sec": 276.8253,
+  "eval_time_sec": 4.5161,
+  "accuracy": 0.726305,
+  "roc_auc": 0.805537,
+  "peak_ram_mb": 409.76
+}
